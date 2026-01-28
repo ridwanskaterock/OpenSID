@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "nama": "Kripik Singkong Balado",
+    "harga": 15000,
+    "deskripsi": "Kripik singkong renyah dengan bumbu balado pedas manis khas desa kami. Dibuat dari singkong pilihan.",
+    "penjual": "Ibu Ani",
+    "telepon": "6281234567890",
+    "gambar": "kripik.jpg"
+  },
+  {
+    "id": "2",
+    "nama": "Kopi Robusta Lokal",
+    "harga": 45000,
+    "deskripsi": "Biji kopi robusta asli yang dipetik dari kebun warga. Roasting medium, cocok untuk kopi tubruk.",
+    "penjual": "Pak Budi",
+    "telepon": "6281234567891",
+    "gambar": "kopi.jpg"
+  },
+  {
+    "id": "3",
+    "nama": "Anyaman Bambu",
+    "harga": 75000,
+    "deskripsi": "Kerajinan tangan anyaman bambu serbaguna, bisa untuk wadah buah atau hiasan rumah.",
+    "penjual": "Kelompok Tani Sejahtera",
+    "telepon": "6281234567892",
+    "gambar": "anyaman.jpg"
+  }
+]
